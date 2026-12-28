@@ -1,9 +1,6 @@
 import type { NextConfig } from "next";
 
-const nextConfig: NextConfig = {
-  /* config options here */
-  cacheComponents: true,
-  partialPrefetching: true,
-};
+// Sem cacheComponents: assim dá para usar force-static e dynamicParams
+const nextConfig: NextConfig = {};
 
 export default nextConfig;
